@@ -13,10 +13,13 @@ Ejemplo de aplicaciónn **API Rest** Para crear Departamentos y Empleados para l
 Para crear la tabla, los **Stored Procedures** y poder hacer rollback, ejecuta los siguientes scripts en este orden:
 
 1. **Creación de tabla y procedimientos almacenados**  
-   Ejecutar el archivo:  Database\StoredProcedures\01_Perfiles_Create_Table_And_Sp.sql
+   Ejecutar el archivo:  Database\01_Perfiles_Create_Table_And_Sp.sql
 
 2. **Rollback (eliminar tabla y procedimientos almacenados)**  
-	Ejecutar el archivo:  Database\StoredProcedures\02_Perfiles_Rollback.sql
+	Ejecutar el archivo:  Database\02_Perfiles_Rollback.sql
+
+2. **Seed (Si desea carga inicial de datos para Departamentos y Empleados )**  
+	Ejecutar el archivo:  Database\03_Perfiles_Seed.sql
 
 ---
 
@@ -32,6 +35,7 @@ Para probar la aplicaciónn en **Visual Studio** o **Visual Studio Code**:
 "DB_PASS": "your-pass"
 "DB_PORT": "port-of-sqlserver"
 "DB_DATABASE": "your-database"
+"DB_PROVIDER": "SqlServer|Oracle"
 ```
 
 ## 🌐 Despliegue en IIS
@@ -40,8 +44,11 @@ Crea una variable de entorno de sistema con la siguiente configuración:
 Clave (Key): API_PERFILES
 Valor (Value): la URL generada por el IIS donde esta publicado el proyecto WebApi.
 
-```DB_HOST = localhost ```
-```DB_USER = your-user ```
-```DB_PASS = your-pass ```
-```DB_PORT = port-of-sqlserver ```
-```DB_DATABASE = your-database ```
+```json
+DB_HOST = localhost 
+DB_USER = your-user 
+DB_PASS = your-pass 
+DB_PORT = port-of-sqlserver 
+DB_DATABASE = your-database 
+DB_PROVIDER = SqlServer|Oracle
+```

@@ -13,7 +13,7 @@ namespace WebApi.Services.Employee
 
         public EmployeeService(ICommandExecuteFactory factory)
         {
-            _factory = factory.GetExecutor("SqlServer");
+            _factory = factory.GetExecutor(Environment.GetEnvironmentVariable("DB_PROVIDER"));
             sqlParams.port = Int32.Parse(Environment.GetEnvironmentVariable("DB_PORT"));
             sqlParams.host = Environment.GetEnvironmentVariable("DB_HOST");
             sqlParams.user = Environment.GetEnvironmentVariable("DB_USER");
