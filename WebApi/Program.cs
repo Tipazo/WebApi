@@ -26,6 +26,8 @@ if (app.Environment.IsDevelopment())
     app.UseSwaggerUI();
 }
 
+app.MapGet("/", () => Results.Text("API is running !!")).ExcludeFromDescription();
+
 app.UseHttpsRedirection();
 
 app.UseAuthorization();

@@ -1,4 +1,4 @@
-# WebApi
+# ASP.NET Core Web Api
 
 Ejemplo de aplicaciónn **API Rest** Para crear Departamentos y Empleados para la empresa PERFILES, S.A.
 
@@ -6,6 +6,8 @@ Ejemplo de aplicaciónn **API Rest** Para crear Departamentos y Empleados para l
 
 ## 🚀 Requisitos
 - [Visual Studio](https://visualstudio.microsoft.com/) o [Visual Studio Code](https://code.visualstudio.com/)  
+- [.NET SDK 8](https://dotnet.microsoft.com/en-us/download/dotnet/8.0) instalado localmente para compilar y publicar el proyecto  
+- [.NET Runtime 8](https://dotnet.microsoft.com/en-us/download/dotnet/8.0) instalado en el servidor IIS para ejecutar la aplicación  
 
 ---
 
