@@ -15,7 +15,7 @@ Ejemplo de aplicaciónn **API Rest** Para crear Departamentos y Empleados para l
 Para crear la tabla, los **Stored Procedures** y poder hacer rollback, ejecuta los siguientes scripts en este orden:
 
 1. **Creación de tabla y procedimientos almacenados**  
-   Ejecutar el archivo:  Database\01_Perfiles_Create_Table_And_Sp.sql
+   Ejecutar los scripts uno por uno:  Database\01_Perfiles_Create_Table_And_Sp.sql
 
 2. **Rollback (eliminar tabla y procedimientos almacenados)**  
 	Ejecutar el archivo:  Database\02_Perfiles_Rollback.sql
